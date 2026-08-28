@@ -1,0 +1,808 @@
+@media (min-width:360px) {
+    .banner-title h1 {
+        font-size: 20px;
+        margin-top: 40px;
+    }
+
+    .banner-title p {
+        font-size: 14px;
+        padding: 0;
+    }
+
+    .explore-btn {
+        margin-bottom: 10px;
+        font-size: 8px;
+        font-weight: 600;
+    }
+
+    .contact-btn {
+        margin-bottom: 10px;
+        font-size: 9px;
+        font-weight: 600;
+    }
+
+    .p-left {
+        padding-left: 0;
+    }
+
+    .about-text1 h2  {
+        font-size: 28px;
+    }
+
+    .girl-bg img {
+        width:250px;
+        height: 328px;
+    }
+
+    .client-logo img {
+        margin-top: 40px;
+        padding-right: 40px;
+    }
+
+    .client-title h2 {
+        font-size: 26px;
+        font-weight: 500;
+        letter-spacing: 0.5px;
+    }
+
+    .client-title h2 span {
+        font-size: 26px;
+        font-weight: 500;
+        letter-spacing: 0.5px;
+    }
+
+    .client-section {
+        padding-top: 50px;
+    }
+    
+    .about-img-text p{
+        margin-bottom: 20px;
+        font-size: 15px;
+    }
+
+    .about-text h2 {
+        margin-top: 20px;
+        font-size: 28px;
+    } 
+
+    .about-text-parra {
+        font-size: 20.8px;
+    }
+
+    .about-us-section {
+        padding: 50px 0;
+    }
+
+    .bg-circle1 {
+        display: none;
+    }
+
+    .about-img-text {
+        flex-direction: column;
+    }
+
+    .m-top-20 {
+        margin-top: 0;
+    }
+
+    .about-text1 h2 {
+        margin-top: 30px;
+    }
+
+    .about-us-section {
+        margin: 10px 0;
+    }
+
+    .review-parra {
+        padding: 0;
+        font-size: 18.5px;
+        margin: 10px 0;
+    }
+
+    .review-star {
+        margin-left: 87px;
+    }
+
+    .prices-title {
+        padding-top: 0px;
+    }
+
+    .price-monthly {
+        justify-content: flex-start;
+    } 
+
+    .community-section {
+        padding: 100px 0 25px;
+    }
+
+    .review-star i {
+         margin-left: 0px;
+        font-size: 15px;
+    }
+
+    .banner-bg1 {
+        padding:50px;
+        margin-top: 60px;
+    }
+
+    .team-title h3 {
+        font-size: 29.74px;
+    }
+
+    .team-svg svg {
+        margin-bottom: 5px;
+        margin-top: 10px;
+    }
+
+    .bg-box-blue {
+        box-shadow :none;
+    }
+
+    .bg-box-pink {
+        box-shadow :none;
+    }
+
+    .bg-box-green {
+        box-shadow :none;
+    }
+
+    .bg-box-purple {
+        box-shadow :none;
+    }
+
+    .m-top {
+        margin-top: 50px;
+    }
+
+    .cards {
+        padding: 60px 0;
+        justify-content: center;
+    }
+
+    .expertise-title {
+        margin-top: 45px;
+    }
+
+    .expertise-title h3 {
+        font-size: 31.419px;
+    }
+
+    .expertise-title p {
+        font-size: 22.5px;
+    }
+
+    .skill-bar {
+        width: 95%;
+        height:6px;
+    }
+
+    .percent {
+        right: 35px;
+    }
+
+    .expertise-title p span::after {
+        opacity: 0;
+    }
+
+    .our-expertise .WORK-AREA  {
+        box-shadow: none;
+    }
+
+    .prices-title h3 {
+        text-align: left;
+        font-size: 31.675px;
+    }   
+
+    .price-monthly {
+        justify-content: flex-start;
+        padding:  0 20px ;
+    } 
+
+    .direction {
+        flex-direction: column;
+        display: flex;
+    }
+    .question-title h3 {
+        font-size: 31.675px;
+    }
+
+    .question-list ul li {
+        font-size: 13px;
+    }
+
+    .justify-content {
+        flex-direction: column;
+    }
+
+    .logo-list {
+        margin-top: 10px;
+    }
+
+    .community-title h3 {
+        font-size: 25px;
+    }
+
+    .col-lg-9 {
+        padding: 0;
+    }
+}
+
+/* ----- SM -----*/
+@media (min-width:576px) {
+    .col-sm-1{width: 8.33%;}
+    .col-sm-2{width: 16.66%;}
+    .col-sm-3{width: 25%;}
+    .col-sm-4{width: 33.33%;}
+    .col-sm-5{width: 41.66%;}
+    .col-sm-6{width: 50%;}
+    .col-sm-7{width: 58.33%;}
+    .col-sm-8{width: 66.66%;}
+    .col-sm-9{width: 75%;}
+    .col-sm-10{width: 83.33%;}
+    .col-sm-11{width: 91.66%;}
+    .col-sm-12{width: 100%;}
+
+    .container {
+        max-width: 540px;
+    }
+
+    .banner-title h1 {
+        font-size: 26px;
+        margin-top: 50px;
+    }
+
+    .banner-title p {
+        font-size: 15px;
+        padding: 0;
+    }
+
+    .explore-btn {
+        margin-bottom: 10px;
+        font-size: 17px;
+        font-weight: 700;
+    }
+
+    .contact-btn {
+        font-size: 17px;
+        font-weight: 700;
+    }   
+
+
+    .girl-bg img {
+        width: 100%;
+        height: auto;
+    }
+
+    .client-logo img {
+        margin-top: 40px;
+        padding-right: 40px;
+        width: 180px;
+        height: 50px;
+    }
+
+    .client-title h2 {
+        font-size: 32.5px;
+        font-weight: 500;
+        letter-spacing: 0.5px;
+    }
+
+    .client-section {
+        padding-top: 70px;
+    }
+
+    .about-img-text p{
+        margin-bottom: 20px;
+        font-size: 15px;
+    }
+
+    .about-us-section {
+        padding: 80px 0;
+    }
+
+    .about-img-text {
+        flex-direction: column;
+    }
+
+    .m-top-20 {
+        margin-top: 0;
+    }
+
+    .about-text1 h2 {
+        margin-top: 30px;
+    }
+
+    .about-us-section {
+        margin: 25px 0;
+    }
+
+    .review-parra {
+        padding: 0;
+        font-size: 18.5px;
+    }
+
+    .review-star {
+        margin-left: 140px;
+    }
+
+    .banner-bg1 {
+        padding:50px;
+        margin-top: 80px;
+    }
+
+    .team-svg {
+        margin-top: 40px;
+    }
+
+    .bg-box-blue {
+        box-shadow :15px 15px 0 rgb(237 242 252);
+    }
+
+    .bg-box-pink {
+        box-shadow :15px 15px 0 #f8ecee;
+    }
+
+    .bg-box-green {
+        box-shadow :15px 15px 0 #ebf7f4;
+    }
+
+    .bg-box-purple {
+        box-shadow :15px 15px 0  #f4f1f7;
+    }
+
+    .m-top {
+        margin-top: 50px;
+    }
+
+    .cards {
+        padding: 80px 0;
+        justify-content: center;
+    }
+
+    .expertise-title {
+        margin-top: 45px;
+    }
+
+    .expertise-title h3 {
+        font-size: 33.419px;
+    }
+
+    .skill-bar {
+        width: 95%;
+        height:6px;
+    }
+
+    .percent {
+        right: 35px;
+    }
+
+    .expertise-title p span::after {
+        opacity: 0;
+    }
+
+    .our-expertise .WORK-AREA  {
+        box-shadow: 30px 25px 0 rgb(237 242 252) ;
+    }
+
+    .prices-title h3 {
+        text-align: left;
+        font-size: 33.403px;
+    }
+
+    .price-monthly {
+        justify-content: flex-start;
+        padding: 0 20px ;
+    } 
+
+    .direction {
+        flex-direction: column;
+        display: flex;
+    }
+    .question-title h3 {
+       font-size: 35.419px;
+    }
+
+    .question-title h3 {
+        font-size: 33.403px;
+    }
+
+    .question-list ul li{
+        font-size: 17px;
+    }
+
+    .justify-content {
+        flex-direction: row;
+        align-items: center;    
+    }
+
+    .community-title h3 {
+        font-size: 25px;
+    }
+
+    .col-lg-9 {
+        padding: 0;
+    }
+
+    .logo-list {
+        margin-top: 0px;
+    }
+}
+
+
+/* -----MD -----*/
+@media (min-width:768px) {
+    .col-md-1{width: 8.33%;}
+    .col-md-2{width: 16.66%;}
+    .col-md-3{width: 25%;}
+    .col-md-4{width: 33.33%;}
+    .col-md-5{width: 41.66%;}
+    .col-md-6{width: 50%;}
+    .col-md-7{width: 58.33%;}
+    .col-md-8{width: 66.66%;}
+    .col-md-9{width: 75%;}
+    .col-md-10{width: 83.33%;}
+    .col-md-11{width: 91.66%;}
+    .col-md-12{width: 100%;}
+
+    .container {
+        max-width: 720px;
+    }
+
+    .banner-title h1 {
+        font-size: 37px;
+    }
+
+    .banner-title p {
+        font-size: 21px;
+        padding: 0;
+    }
+
+    .client-logo img {
+        margin-top: 40px;
+        padding-right: 40px;
+    }
+
+    .client-title h2 {
+        font-size: 36px;
+        font-weight: 500;
+        letter-spacing: 0.5px;
+    }
+
+    .client-section {
+        padding-top: 80px;
+    }
+
+    .about-text h2 {
+        margin-top: 30px;
+    }    
+
+    .about-us-section {
+        padding: 100px 0;
+    }
+
+    .about-text1 h2 {
+        margin-top: 30px;
+    }
+
+    .about-us-section {
+        margin: 35px 0;
+    }
+
+    .review-parra {
+        padding: 0;
+    }
+
+    .review-star {
+        margin-left: 233px;
+    }
+
+    .team-svg {
+        margin-top: 40px;
+    }
+
+    .m-top {
+        margin-top: 50px;
+    }
+
+    .cards {
+        padding: 100px 0;
+        justify-content: center;
+    }
+
+    .expertise-title {
+        margin-top: 45px;
+    }
+
+    .expertise-title h3 {
+        font-size: 35.419px;
+    }
+
+    .skill-bar {
+        width: 95%;
+        height:6px;
+    }
+
+    .percent {
+        right: 35px;
+    }
+
+    .expertise-title p span::after {
+        opacity: 1;
+}
+
+    .our-expertise .WORK-AREA  {
+        box-shadow: 30px 25px 0 rgb(237 242 252) ;
+    }
+
+    .prices-title h3 {
+        text-align: left;
+        font-size: 35.419px;
+    }
+
+    .price-monthly {
+        justify-content: flex-start;
+        padding: 0 20px ;
+    } 
+
+    .kk {
+        justify-content: center;
+    }
+
+    .direction {
+        flex-direction: column;
+        display: flex;
+    }
+
+    .question-title h3 {
+        font-size: 35.419px;
+    }
+
+     .justify-content {
+        flex-direction: row;
+        align-items: center;
+    }
+
+    .community-title h3 {
+        font-size: 25px;
+    }
+
+    .prices-title {
+        padding-top: 0px;
+    }
+
+}
+
+
+/* -----LG -----*/
+@media (min-width:992px) {
+    .col-lg-1{width: 8.33%;}
+    .col-lg-2{width: 16.66%;}
+    .col-lg-3{width: 25%;}
+    .col-lg-4{width: 33.33%;}
+    .col-lg-5{width: 41.66%;}
+    .col-lg-6{width: 50%;}
+    .col-lg-7{width: 58.33%;}
+    .col-lg-8{width: 66.66%;}
+    .col-lg-9{width: 75%;}
+    .col-lg-10{width: 83.33%;}
+    .col-lg-11{width: 91.66%;}
+    .col-lg-12{width: 100%;}
+
+    .container {
+        max-width: 960px;
+    }
+
+    .MENU-ICON i {
+        font-size: 30px;
+        display: none;
+    }
+
+    .menu ul li {
+        display: flex;
+    }
+
+    .order-1 {
+        display: flex;
+        order: 1;
+        flex-direction: column;
+    }
+
+    .order-2 {
+        display: flex;
+        order: 2;
+    }
+
+    .banner-title h1 {
+        font-size: 47px;
+        text-align: left;
+    }
+
+    .banner-title p {
+        text-align: left;
+    }
+
+    .btn {
+        text-align: left;
+    }
+
+    .girl-bg {
+        padding-left: 100px;
+    }
+
+    .client-section {
+        padding-top: 100px;
+    }
+
+    .about-us-section {
+        padding: 120px 0;
+    }
+
+    .about-us-section {
+        margin: 50px 0;
+    }
+
+    .figure img {
+        display: flex;
+    }
+
+    .review-star {
+    margin-left: 250px;
+    }
+
+    .review-star i {
+        margin-left: 5px;
+    }
+
+    .banner-bg1 {
+        padding:50px 50px 0 50px;
+        margin-top: 120px;
+    }
+
+    .team-title h3 {
+        font-size: 35.662px;
+    }
+
+     .team-svg svg {
+        margin-bottom: 15px;
+    }
+
+    .m-top {
+        margin-top: 0;
+    }
+
+    .cards {
+        padding: 120px 0;
+    }
+
+    .our-expertise .WORK-AREA  {
+        box-shadow: 30px 25px 0 rgb(237 242 252) ;
+    }
+
+    .direction {
+        flex-direction: row;
+        display: flex;
+    }
+
+    .question-title h3 {
+        font-size: 37px;
+    }
+
+    .prices-title h3 {
+    font-size: 40px;
+    font-family: var(--dm-display);
+    font-weight: 500;
+    margin-bottom: 25px;
+    color: #343F52;
+    line-height: 1.2;
+    }
+
+    .banner-title h1 {
+    color: #343F52;
+    font-size: 40px;
+    margin-bottom: 25px;
+    font-weight: 200;
+    font-family: var(--dm-display);
+    line-height: 1.15;
+    margin-top: 90px;
+    text-align: left;
+    }
+
+    .price-monthly {
+        justify-content: flex-end;
+    }
+
+    .client-title h2 {
+        font-size: 40px;
+        margin-bottom: 15px;
+        font-family: var(--dm-display);
+        color: #343F52;
+        padding-right: 25px;
+        font-weight: 600;
+        letter-spacing: 2px;
+    }
+
+    .about-text h2 {
+        font-size: 39px;
+        font-family: var(--dm-display);
+        margin-bottom: 15px;
+        color: #343F52;    
+        font-weight: 400;
+    }
+
+    .about-text1 h2 {
+        font-size: 39px;
+        font-family: var(--dm-display);
+        margin-bottom: 15px;
+        color: #343F52;    
+        font-weight: 400;
+    }
+    .expertise-title h3 {
+        font-size: 40px;
+        margin-bottom: 15px;
+        font-family: var(--dm-display);
+        color: #343F52;
+        font-weight: 500;
+    }
+
+    .prices-title {
+        padding-top: 80px;
+    }
+
+    .question-title h3 {
+        font-size: 40px;
+        font-family: var(--dm-display);
+        margin-bottom: 20px;
+        color: #374255;
+        font-weight: 500;
+    }
+
+    .community-title h3 {
+        font-size: 26px;
+    }
+
+}
+
+
+/* -----XL -----*/
+@media (min-width:1200px) {
+    .col-xl-1{width: 8.33%;}
+    .col-xl-2{width: 16.66%;}
+    .col-xl-3{width: 25%;}
+    .col-xl-4{width: 33.33%;}
+    .col-xl-5{width: 41.66%;}
+    .col-xl-6{width: 50%;}
+    .col-xl-7{width: 58.33%;}
+    .col-xl-8{width: 66.66%;}
+    .col-xl-9{width: 75%;}
+    .col-xl-10{width: 83.33%;}
+    .col-xl-11{width: 91.66%;}
+    .col-xl-12{width: 100%;}
+
+    .container {
+        max-width: 1140px;
+    }
+
+    .banner-bg1 {
+        padding: 50px 50px 195px 50px;
+    }
+}
+
+
+/* -----XXL -----*/
+@media (min-width:1400px) {
+    .col-xxl-1{width: 8.33%;}
+    .col-xxl-2{width: 16.66%;}
+    .col-xxl-3{width: 25%;}
+    .col-xxl-4{width: 33.33%;}
+    .col-xxl-5{width: 41.66%;}
+    .col-xxl-6{width: 50%;}
+    .col-xxl-7{width: 58.33%;}
+    .col-xxl-8{width: 66.66%;}
+    .col-xxl-9{width: 75%;}
+    .col-xxl-10{width: 83.33%;}
+    .col-xxl-11{width: 91.66%;}
+    .col-xxl-12{width: 100%;}
+
+    .container {
+        max-width: 1320px;
+    }
+}
